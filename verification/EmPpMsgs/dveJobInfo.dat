@@ -1,0 +1,5 @@
+jobName=EmPpMsgs
+jobType=emprep
+designName=steerable_antenna_lib:crossover:layout
+ruleFilePath=
+addInfo="EM preprocessor messages displayed as DRC errors"

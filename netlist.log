@@ -1,0 +1,45 @@
+; Top Design: "steerable_antenna_lib:crossover:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="steerable_antenna_lib:crossover:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+MTEE_ADS:Tee6  N__3 N__1 N__0 Subst="MSub1" W1=W_50 mm W2=W_35 mm W3=W_50 mm 
+MTEE_ADS:Tee5  N__19 N__21 N__17 Subst="MSub1" W1=W_35 mm W2=W_50 mm W3=W_50 mm 
+MTEE_ADS:Tee3  N__4 N__6 N__5 Subst="MSub1" W1=W_35 mm W2=W_35 mm W3=W_50 mm 
+MTEE_ADS:Tee4  N__10 N__15 N__16 Subst="MSub1" W1=W_35 mm W2=W_35 mm W3=W_50 mm 
+MLIN2:TL1  N__17 N__0 Subst="MSub1" W=1.724 mm L=L_50 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL2  N__19 N__6 Subst="MSub1" W=W_35 mm L=L_35 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL3  N__1 N__10 Subst="MSub1" W=W_35 mm L=L_35 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL4  N__5 N__16 Subst="MSub1" W=W_50 mm L=L_50 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+
+L_50=16.5 tune{ 9.294 to 27.882 by 1.8588000000000002 }
+W_50=1.725 tune{ 9.294 to 27.882 by 1.8588000000000002 }
+W_35=2.886 tune{ 9.294 to 27.882 by 1.8588000000000002 }
+L_35=23.86034 tune{ 9.107 to 27.320999999999998 by 1.8214 }
+model MSub1 MSUB H=0.76 mm Er=3.48 Mur=1 Cond=1.0E+50 Hu=1e+33 mm T=0 mm TanD=0.0037 Rough=0 mm DielectricLossModel=1 FreqForEpsrTanD=1.0 GHz LowFreqForTanD=1.0 kHz HighFreqForTanD=1.0 THz RoughnessModel=2 
+Port:TermG4  N__24 0 Num=4 Z=50 Ohm Noise=yes 
+Port:TermG3  N__12 0 Num=3 Z=50 Ohm Noise=yes 
+Port:TermG2  N__18 0 Num=2 Z=50 Ohm Noise=yes 
+Port:TermG1  N__22 0 Num=1 Z=50 Ohm Noise=yes 
+MLIN2:TL9  N__15 N__13 Subst="MSub1" W=W_35 mm L=L_35 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL11  N__3 N__18 Subst="MSub1" W=W_50 mm L=4 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL7  N__20 N__4 Subst="MSub1" W=W_35 mm L=L_35 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL10  N__22 N__21 Subst="MSub1" W=W_50 mm L=4 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
+SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
+
+SweepPlan: SP1_stim Start=2.4 GHz Stop=2.48 GHz Step=10 MHz 
+
+OutputPlan:SP1_Output \
+      Type="Output" \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2
+
+#load "python","LinearCollapse"
+Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
+MTEE_ADS:Tee7  N__11 N__20 N__7 Subst="MSub1" W1=W_50 mm W2=W_35 mm W3=W_50 mm 
+MTEE_ADS:Tee8  N__13 N__2 N__14 Subst="MSub1" W1=W_35 mm W2=W_50 mm W3=W_50 mm 
+MLIN2:TL12  N__7 N__14 Subst="MSub1" W=W_50 mm L=L_50 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL13  N__11 N__12 Subst="MSub1" W=W_50 mm L=4 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
+MLIN2:TL14  N__24 N__2 Subst="MSub1" W=W_50 mm L=4 mm Wall1=1.0E+30 mil Wall2=1.0E+30 mil Mod=1 
