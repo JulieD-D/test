@@ -1,0 +1,156 @@
+==============================================================================
+
+                  ------ MOMENTUM STATISTICS (MW mode) ------
+
+              Momentum MomEngine_64 2026.10.411 (*) built: Oct 13 2025
+                           Thu Dec 17 11:39:17 2026
+
+==============================================================================
+
+
+------------------------------------------------------------------------------
+MESH
+------------------------------------------------------------------------------
+ Frequency          : 4 GHz
+
+ Rectangular cells  : 4966
+ Quadrangular cells : 29
+ Triangular cells   : 20
+ Via cells          : 0
+
+ Edge currents      : 9465
+
+------------------------------------------------------------------------------
+SOLVER                        USER TIME      ELAPSED TIME      MEMORY         
+PROCESSES                      (h:m:s)          (h:m:s)         (MB)          
+------------------------------------------------------------------------------
+
+SIMULATION SET-UP
+-----------------
+ Initialization           |     0: 0: 1   |     0: 0: 2   |     52.28   
+ Ports analysis           |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Mesh processing          |     0: 0: 2   |     0: 0: 2   |     42.30   
+
+ Matrix size : 9465
+ Reduced matrix size : 8708
+ Estimated process size : 1734.45 MB
+
+ Simulation temperature : 298.15 K
+
+1. SIMULATION FREQUENCY = 2 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 0   |      0.48   
+ Basis creation           |     0: 0:13   |     0: 0: 7   |    167.43   
+ Matrix load              |     0: 1:11   |     0: 0:31   |    402.43   
+ Matrix solve             |     0: 0: 7   |     0: 0: 4   |    103.13   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.36   
+
+2. SIMULATION FREQUENCY = 4 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 1   |      1.57   
+ Matrix load              |     0: 1:12   |     0: 0:10   |      8.24   
+ Matrix solve             |     0: 0:13   |     0: 0: 2   |      0.21   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 1   |     0: 0: 0   |      0.00   
+
+3. SIMULATION FREQUENCY = 3.33333 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Matrix load              |     0: 1: 9   |     0: 0: 9   |      0.23   
+ Matrix solve             |     0: 0:11   |     0: 0: 2   |      0.00   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 0   |     0: 0: 0   |      0.00   
+
+4. SIMULATION FREQUENCY = 2.66667 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Matrix load              |     0: 1:11   |     0: 0:10   |      1.29   
+ Matrix solve             |     0: 0:11   |     0: 0: 1   |      0.04   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 0   |     0: 0: 0   |      0.54   
+
+5. SIMULATION FREQUENCY = 3 GHz 
+-------------------------
+ Green functions          |     0: 0: 1   |     0: 0: 0   |      0.00   
+ Matrix load              |     0: 1:21   |     0: 0:14   |      0.24   
+ Matrix solve             |     0: 0:19   |     0: 0: 4   |      0.00   
+ S parameters             |     0: 0: 1   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 0   |     0: 0: 0   |      0.00   
+
+6. SIMULATION FREQUENCY = 3.88889 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Matrix load              |     0: 1:10   |     0: 0:18   |      0.11   
+ Matrix solve             |     0: 0: 6   |     0: 0: 4   |      0.00   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 0   |     0: 0: 0   |      0.00   
+
+7. SIMULATION FREQUENCY = 2.33333 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Matrix load              |     0: 0:52   |     0: 0:30   |      0.26   
+ Matrix solve             |     0: 0:12   |     0: 0: 2   |      0.00   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 0   |     0: 0: 0   |      0.00   
+
+8. SIMULATION FREQUENCY = 2.11111 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Matrix load              |     0: 0:54   |     0: 0: 7   |      0.32   
+ Matrix solve             |     0: 0: 8   |     0: 0: 1   |      0.00   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 0   |     0: 0: 0   |      0.00   
+
+9. SIMULATION FREQUENCY = 3.7037 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Matrix load              |     0: 0:40   |     0: 0: 5   |      0.00   
+ Matrix solve             |     0: 0: 8   |     0: 0: 1   |      0.00   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 0   |     0: 0: 0   |      0.00   
+
+10. SIMULATION FREQUENCY = 2.05556 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Matrix load              |     0: 0:40   |     0: 0: 5   |      0.00   
+ Matrix solve             |     0: 0: 9   |     0: 0: 1   |      0.00   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 1   |     0: 0: 0   |      0.00   
+
+11. SIMULATION FREQUENCY = 2.83333 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Matrix load              |     0: 0:54   |     0: 0: 9   |      0.00   
+ Matrix solve             |     0: 0:19   |     0: 0: 3   |      0.00   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 1   |     0: 0: 1   |      0.00   
+
+12. SIMULATION FREQUENCY = 2.44444 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Matrix load              |     0: 0:53   |     0: 0: 8   |      0.00   
+ Matrix solve             |     0: 0: 5   |     0: 0: 3   |      0.00   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 0   |     0: 0: 0   |      0.00   
+
+13. SIMULATION FREQUENCY = 3.96296 GHz 
+-------------------------
+ Green functions          |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Matrix load              |     0: 0:42   |     0: 0:17   |      0.00   
+ Matrix solve             |     0: 0: 6   |     0: 0: 3   |      0.00   
+ S parameters             |     0: 0: 0   |     0: 0: 0   |      0.00   
+ Adaptive sampling        |     0: 0: 0   |     0: 0: 0   |      0.00   
+
+------------------------------------------------------------------------------
+TOTALS
+------------------------------------------------------------------------------
+ Nr of Frequencies   : 13 
+
+ Physical memory :    781.48 MB
+ Virtual memory  :    802.86 MB
+ Page faults     :       243645
+ User Time       :    0h15m24s
+ Elapsed Time    :    0h 3m37s
+
+==============================================================================
+
