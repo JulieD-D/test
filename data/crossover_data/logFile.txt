@@ -1,0 +1,20 @@
+
+hpeesofsim (*) 635.shp Oct 26 2025, MINT version 5
+    (64-bit windows built: Mon Oct 27, 2025 05:08:04 +0000)
+
+***** Simulation started at Thu Dec 17 08:15:19 2026
+      Running on host: "Esrolia"
+      In Directory: "C:\Users\Julie\steerable_antenna_wrk\data"
+      Process ID: 9200
+
+Warning detected by hpeesofsim in Substrate model during netlist flattening.
+    Simulations referencing substrate `MSub1' will not include metal loss
+    because metal thickness is zero.
+
+
+SP SP1[1] <steerable_antenna_lib:crossover:schematic>   freq=(2.4 GHz->2.48 GHz)
+
+
+Resource usage:
+  Total stopwatch time     =     4.15 seconds.
+
